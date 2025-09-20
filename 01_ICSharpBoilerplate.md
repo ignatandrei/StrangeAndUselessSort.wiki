@@ -12,11 +12,13 @@ In the PR review they discovered many things. The ones that I agree with are :
 ```xml
  <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
  <ImplicitUsings>enable</ImplicitUsings>
-+ <Nullable>enable</Nullable>
+ <Nullable>enable</Nullable>
  <IsPackable>false</IsPackable>
  ```
 
 2. Not referencing  SUT  in tests 
 
 3. Prefer async tests
+
+And many others , that I do not agree with, that you can see at [PR 1](https://github.com/ignatandrei/StrangeAndUselessSort/pull/1)
 
